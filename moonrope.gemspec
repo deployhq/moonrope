@@ -12,6 +12,8 @@ Gem::Specification.new do |s|
   s.summary     = "An API server DSL."
   s.description = "A full library allowing you to create sexy DSLs to define your RPC-like APIs."
   s.files = Dir["**/*"]
+  # ERB.new takes the trim mode as a keyword (DocContext#render) from Ruby 2.6.
+  s.required_ruby_version = ">= 2.6"
   s.bindir = "bin"
   s.executables << 'moonrope'
   s.add_dependency "json"
