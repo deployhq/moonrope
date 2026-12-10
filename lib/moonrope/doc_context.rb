@@ -70,7 +70,7 @@ module Moonrope
     end
 
     def render(template_file)
-      ERB.new(File.read(template_file), nil, '-').result(binding)
+      ERB.new(File.read(template_file), trim_mode: '-').result(binding)
     end
 
     def partial(name, attributes = {})
